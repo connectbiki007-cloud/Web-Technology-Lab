@@ -1,0 +1,62 @@
+<!-- 8. Show the use of the event attributes i.e. onclick, onchange, onmouseenter -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Event Attributes</title>
+    <style>
+      .box {
+        width: 200px;
+        padding: 20px;
+        background-color: lightgray;
+        border: 2px dashed #333;
+        text-align: center;
+        margin-top: 10px;
+        cursor: pointer;
+      }
+      .container {
+        margin-bottom: 30px;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demonstrating HTML Event Attributes</h1>
+    <div class="container">
+      <h3>The 'onclick' Event</h3>
+      <p>Click the button to trigger an alert.</p>
+      <button onclick="alert('Button was clicked')">Click Here</button>
+    </div>
+    <div class="container">
+      <h3>The 'onchange' Event</h3>
+      <p>
+        Select an option or type in the box and click away to see the change.
+      </p>
+      <input
+        type="text"
+        placeholder="Type something..."
+        onchange="this.style.backgroundColor = 'yellow'"
+      />
+      <small>(Change occurs after you lose focus on the input box)</small>
+    </div>
+    <div class="container">
+      <h3>The 'onmouseenter' Event</h3>
+      <p>Hover your mouse over the box below to change its style.</p>
+      <div
+        class="box"
+        onmouseenter="
+          this.style.backgroundColor = 'lightblue';
+          this.innerHTML = 'Mouse Entered!';
+        "
+        onmouseenter="
+          this.style.backgroundColor = 'lightgray';
+          this.innerHTML = 'Hover over me!';
+        "
+      >
+        Hover over me
+      </div>
+    </div>
+  </body>
+</html>

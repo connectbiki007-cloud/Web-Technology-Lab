@@ -1,0 +1,66 @@
+<!-- 7. Prepare a table to show cell merge (rowspan and colspan) along with thead, tbody, tfoot,
+tr, th and td -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      table {
+        width: 80%;
+        border-collapse: collapse;
+        margin: 20px auto;
+      }
+      th,
+      td {
+        border: 1px solid #333;
+        padding: 12px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center">Student Lab Schedule & Fees</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Time Slot</th>
+          <th>Subject</th>
+          <th>Lab Fee</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">Sunday</td>
+          <td>7:00 AM - 9:00 AM</td>
+          <td>Web Technology</td>
+          <td>Rs. 500</td>
+        </tr>
+        <tr>
+          <td>9:00 AM - 11:00 AM</td>
+          <td>Theory Class</td>
+          <td>--</td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td colspan="2">Holiday</td>
+          <td>--</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>7:00 AM - 10:00 AM</td>
+          <td>Graphics</td>
+          <td>Rs. 400</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">Total Lab Expenses</td>
+          <td>Rs. 900</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>

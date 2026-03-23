@@ -1,0 +1,44 @@
+<!-- 3. Prepare a showcase HTML page of the block and inline tags/elements. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Page</title>
+    <style>
+      .block-demo {
+        border: 2px solid blue;
+        margin: 10px 0;
+        padding: 5px;
+      }
+      .inline-demo {
+        border: 2px solid greenyellow;
+        padding: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Block vs Inline Elements</h1>
+    <h2>Block-Level Elements</h2>
+    <p>These elements take up the full horixontal width of the page.</p>
+    <div class="block-demo">
+      <ul>
+        <li>This is an Unordered List (&lt;ul&gt;).</li>
+        <li>Lists are also block-level structures.</li>
+      </ul>
+    </div>
+    <hr />
+    <h2>Inline Elements</h2>
+    <div class="block-demo">
+      Inside this block, we have an
+      <span class="inline-demo">&lt;span&gt; tag</span>, a
+      <strong class="inline-demo"> strong (bold)</strong>, and an
+      <em class="inline-demo">em (italic) tag</em>.
+    </div>
+    <p>
+      An anchor tag
+      <a href="#" class="inline-demo">&lt;a&gt; </a>is also inline elements,
+      this is also <mark class="inline-demo">&lt;mark&gt; tag</mark>.
+    </p>
+  </body>
+</html>
